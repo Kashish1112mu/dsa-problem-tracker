@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 from flask import Flask, render_template, request, redirect
 from database import get_connection
-from recommendations import get_ai_suggestions, next_best_problem
+
 app = Flask(__name__)
 load_dotenv()
 
